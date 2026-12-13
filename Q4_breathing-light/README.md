@@ -86,5 +86,5 @@ The design of `breathing_light` is divided into two main modules:
 <img width="1400" height="545" alt="2" src="https://github.com/user-attachments/assets/78a49764-6844-4041-a301-80acb98deb9d" />
 <img width="1400" height="460" alt="3" src="https://github.com/user-attachments/assets/817d25f4-a5c3-45ea-8e14-21a49026c5b8" />
 <img width="1400" height="421" alt="4" src="https://github.com/user-attachments/assets/98bd9b3c-2071-4eea-8204-97e161a25dd2" />
-<img width="1400" height="577" alt="5" src="https://github.com/user-attachments/assets/eda65da3-e37c-4805-a95b-3d502da89ae6" />
-<img width="1400" height="567" alt="6" src="https://github.com/user-attachments/assets/ac21c766-c468-4438-8811-02a6b5affa07" /></br>
+<img width="1400" height="558" alt="5" src="https://github.com/user-attachments/assets/3bfc37f2-8983-4150-b498-45e2f702fdcc" />
+<img width="1400" height="564" alt="6" src="https://github.com/user-attachments/assets/685e8958-9a2e-4aa3-aff4-700484a812ba" /></br>
