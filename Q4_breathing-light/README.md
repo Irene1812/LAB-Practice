@@ -10,7 +10,9 @@ The design of `breathing_light` is divided into two main modules:
 
 2. Dual Counter（PWM Generator）:
    - Use two counters and an FSM to generate a PWM signal to control the brightness of an LED.
-   - 利用兩個 Counter 和 FSM 產生 PWM 訊號，控制 LED 亮度。<br/>
+   - 利用兩個 Counter 和 FSM 產生 PWM 訊號，控制 LED 亮度。
+
+3. Watch the demo video on YouTube: https://youtu.be/fdh5KdrUSqo <br/>
 
 ### Board Operation
 - rst (SW7) is an active-low reset: 0 = reset (LED off); 1 = operational.
