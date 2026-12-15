@@ -1,6 +1,6 @@
 # FPGA Breathing Light Overview
 
-<img width="1400" height="331" alt="1" src="https://github.com/user-attachments/assets/848fab9d-149f-43f4-be94-219ced4149b1" /></br>
+<img width="1400" height="401" alt="1" src="https://github.com/user-attachments/assets/450b968c-2d6a-4c26-a440-054c68dca71c" /></br>
 
 The design of `breathing_light` is divided into two main modules:
 
@@ -12,7 +12,7 @@ The design of `breathing_light` is divided into two main modules:
    - Use two counters and an FSM to generate a PWM signal to control the brightness of an LED.
    - 利用兩個 Counter 和 FSM 產生 PWM 訊號，控制 LED 亮度。<br/>
 
-**Board Operation**
+### Board Operation
 - rst (SW7) is an active-low reset: 0 = reset (LED off); 1 = operational.
 - mode_sel (SW6): 0 = slow breathing; 1 = fast breathing.
 
@@ -83,8 +83,8 @@ The design of `breathing_light` is divided into two main modules:
    - Generates the PWM output signal according to the brightness control boundary and the current FSM state.
    - 根據亮度控制上限值及目前的 FSM 狀態，產生 PWM 輸出訊號，以控制 LED 的亮暗程度。<br/>
 
-<img width="1400" height="545" alt="2" src="https://github.com/user-attachments/assets/78a49764-6844-4041-a301-80acb98deb9d" />
-<img width="1400" height="460" alt="3" src="https://github.com/user-attachments/assets/817d25f4-a5c3-45ea-8e14-21a49026c5b8" />
-<img width="1400" height="421" alt="4" src="https://github.com/user-attachments/assets/98bd9b3c-2071-4eea-8204-97e161a25dd2" />
-<img width="1400" height="558" alt="5" src="https://github.com/user-attachments/assets/3bfc37f2-8983-4150-b498-45e2f702fdcc" />
-<img width="1400" height="564" alt="6" src="https://github.com/user-attachments/assets/685e8958-9a2e-4aa3-aff4-700484a812ba" /></br>
+<img width="1400" height="899" alt="2" src="https://github.com/user-attachments/assets/7b930005-deff-407f-98ce-e260896fc0c0" />
+<img width="1400" height="601" alt="3" src="https://github.com/user-attachments/assets/3f62e81d-6675-4d9c-b281-6a1d1093d2ab" />
+<img width="1401" height="405" alt="4" src="https://github.com/user-attachments/assets/6ae60215-1384-47a0-bba1-f1f537b53aff" />
+<img width="1399" height="600" alt="5" src="https://github.com/user-attachments/assets/d0c30d2c-9bd4-401e-9627-5982e38efd7b" />
+<img width="1400" height="572" alt="6" src="https://github.com/user-attachments/assets/9e1dcb27-5f6a-4c04-a623-c0beb31bdf71" /></br>
