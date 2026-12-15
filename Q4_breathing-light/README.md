@@ -86,7 +86,7 @@ The design of `breathing_light` is divided into two main modules:
    - 根據亮度控制上限值及目前的 FSM 狀態，產生 PWM 輸出訊號，以控制 LED 的亮暗程度。<br/>
 
 <img width="1400" height="899" alt="2" src="https://github.com/user-attachments/assets/7b930005-deff-407f-98ce-e260896fc0c0" />
-<img width="1400" height="601" alt="3" src="https://github.com/user-attachments/assets/3f62e81d-6675-4d9c-b281-6a1d1093d2ab" />
+<img width="1400" height="599" alt="3" src="https://github.com/user-attachments/assets/1cb2bd72-caf2-41d4-9dd6-89ff7f8f7c46" />
 <img width="1401" height="405" alt="4" src="https://github.com/user-attachments/assets/6ae60215-1384-47a0-bba1-f1f537b53aff" />
 <img width="1399" height="600" alt="5" src="https://github.com/user-attachments/assets/d0c30d2c-9bd4-401e-9627-5982e38efd7b" />
 <img width="1400" height="572" alt="6" src="https://github.com/user-attachments/assets/9e1dcb27-5f6a-4c04-a623-c0beb31bdf71" /></br>
